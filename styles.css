@@ -1,0 +1,139 @@
+/* Reset simples */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Cabeçalho */
+header {
+  background: #444;
+  color: white;
+  padding: 1rem 0;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  margin: auto;
+}
+
+.logo {
+  width: 100px;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Seção início */
+#inicio {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 2rem;
+  background: #f4f4f4;
+}
+
+#inicio img {
+  width: 300px;
+  border-radius: 10px;
+}
+
+#inicio button {
+  padding: 10px 20px;
+  border: none;
+  background: #ff6600;
+  color: white;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#inicio button:hover {
+  background: #cc5200;
+}
+
+/* Galeria */
+.galeria {
+  padding: 2rem;
+  text-align: center;
+}
+
+.galeria h2 {
+  margin-bottom: 1rem;
+}
+
+.galeria .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.galeria img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Contato */
+.contato {
+  padding: 2rem;
+  background: #f4f4f4;
+}
+
+.contato h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.contato form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.contato input,
+.contato textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.contato button {
+  padding: 10px;
+  background: #444;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.contato button:hover {
+  background: #222;
+}
+
+/* Rodapé */
+footer {
+  background: #444;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
